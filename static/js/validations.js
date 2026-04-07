@@ -7,7 +7,7 @@ function validatefname(){
     }
 }
 
-function checkEmailExists(){
+function validatelname(){
     var lname = document.getElementById('lastname').value;
 
     if(!/^[a-zA-Z]*$/.test(lname)){
@@ -46,12 +46,15 @@ function validatephno(){
 
 function validateemail(){
     var email = document.getElementById('email').value;
+
     var pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
 
     if(!pattern.test(email)){
         alert("Enter valid email");
+        document.getElementById('email').focus();
         return false;
     }
+    return true;
 }
 
 function validatepin(){
