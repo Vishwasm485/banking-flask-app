@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MY PROFILE</title>
+<link href="../static/CSS/table.css" rel="stylesheet" type="text/css">
+<link href="../static/CSS/style.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="../static/js/validations.js"></script>
+</head>
+
+<body>
+<div id="navbar" class="navbar">
+<a href="/logout">LOGOUT</a>
+<a href="/dashboard">DASHBOARD</a>
+</div>
+<center>
+
+<h2>MY PROFILE DETAILS</h2>
+
+<table border="1" id="datatable">
+
+<tr>
+<th>FIRST NAME</th>
+<th>LAST NAME</th>
+<th>EMAIL</th>
+<th>PHONE</th>
+<th>GENDER</th>
+<th>DOB</th>
+<th>ADDRESS</th>
+<th>ACTION 1</th>
+<th>ACTION 2</th>
+</tr>
+
+{% for r in customer %}
+<tr>
+<td>{{r[1]}}</td>
+<td>{{r[2]}}</td>
+<td>{{r[3]}}</td>
+<td>{{r[4]}}</td>
+<td>{{r[5]}}</td>
+<td>{{r[6]}}</td>
+<td>{{r[7]}}</td>
+
+<td><a href="/deleteprofile/{{r[0]}}" onclick="return validatedelete()">DELETE PROFILE</a></td>
+<td><a href="/editprofile/{{r[0]}}">EDIT PROFILE</a></td>
+
+</tr>
+{% endfor %}
+
+</table>
+
+</center>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Transaction History</title>
+<link href="../static/CSS/style.css" rel="stylesheet" type="text/css">
+<link href="../static/CSS/table.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div id="navbar" class="navbar">
+<a href="/dashboard">DASHBOARD</a>
+<a href="/logout">LOGOUT</a>
+</div>
+<center>
+
+<h2>TRANSACTION HISTORY</h2>
+
+<table border="1" cellpadding="10" id="datatable">
+
+<tr>
+<th>TYPE</th>
+<th>AMOUNT</th>
+<th>DATE</th>
+</tr>
+
+{% for t in transactions %}
+<tr>
+<td>{{t[0]}}</td>
+<td>{{t[1]}}</td>
+<td>{{t[2]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</center>
+
+</body>
+</html>

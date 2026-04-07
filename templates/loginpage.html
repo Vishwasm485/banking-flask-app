@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SBI LOGIN</title>
+<link href="../static/CSS/style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div id="navbar" class="navbar">
+<a href="/">Home</a>
+<a href="/loginpage" class="active">Login</a>
+<a href="/createnewaccpage">Create Account</a>
+</div>
+<center>
+<br><br>
+<form action="/loginpage" method="POST" id="myform">
+    
+    <img src="../static/images/download.png">
+    <h1>SBI LOGIN</h1>
+    {% with messages = get_flashed_messages() %}
+{% if messages %}
+<ul style="color:red;">
+{% for message in messages %}
+<li>{{ message }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endwith %}
+<label>
+Email
+<input type="email" name="email" required>
+</label>
+<br>
+<br>
+<br>
+<label>
+PIN
+<input type="password" name="pin" required>
+</label>
+<br>
+<br>
+<input type="submit" value="Login" id="submit1">
+
+</form>
+
+</center>
+
+</body>
+</html>

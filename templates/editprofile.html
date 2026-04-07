@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EDIT PROFILE</title>
+<link href="../static/CSS/style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div id="navbar" class="navbar">
+<a href="/dashboard">DASHBOARD</a>
+</div>
+<center>
+
+<h2>EDIT PROFILE</h2>
+
+<form action="/updateprofile" method="POST">
+
+<input type="hidden" name="cid" value="{{customer[0]}}">
+
+<table border="1">
+
+<tr>
+<td>FIRST NAME</td>
+<td><input type="text" name="firstname" readonly value="{{customer[1]}}" ></td>
+</tr>
+
+<tr>
+<td>LAST NAME</td>
+<td><input type="text" name="lastname" readonly value="{{customer[2]}}"></td>
+</tr>
+
+<tr>
+<td>EMAIL</td>
+<td><input type="email" name="email" value="{{customer[3]}}"></td>
+</tr>
+
+<tr>
+<td>PHONE</td>
+<td><input type="number" name="phno" value="{{customer[4]}}"></td>
+</tr>
+
+<tr>
+<td>GENDER</td>
+<td>
+<select name="gender" readonly>
+<option value="MALE">MALE</option>
+<option value="FEMALE">FEMALE</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>DOB</td>
+<td><input type="date" name="dob" readonly value="{{customer[6]}}"></td>
+</tr>
+
+<tr>
+<td>ADDRESS</td>
+<td><textarea name="address">{{customer[7]}}</textarea></td>
+</tr>
+
+<tr>
+<td></td>
+<td><input type="submit" value="UPDATE PROFILE"></td>
+</tr>
+
+</table>
+
+</form>
+
+</center>
+
+</body>
+</html>

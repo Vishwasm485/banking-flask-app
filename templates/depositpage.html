@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit Page</title>
+    <link href="../static/CSS/style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <div id="navbar" class="navbar">
+    <a href="/logout">LOGOUT</a>
+<a href="/dashboard">DASHBOARD</a></div>
+<center>
+
+<h2>DEPOSIT YOUR AMOUNT</h2>
+
+{% for msg in get_flashed_messages() %}
+<h3 style="color:green;">{{msg}}</h3>
+{% endfor %}
+
+<form action="/deposit" method="POST" id="formcard">
+
+<table>
+
+<tr>
+<td>Enter Amount</td>
+<td><input type="number" name="amount" required></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<input type="submit" value="DEPOSIT" id="submit1">
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</center>
+</body>
+</html>
